@@ -1,3 +1,6 @@
+[package]
+license-files = [ "LICENSE" ]
+
 [[package.extra-sources]]
 number = 2
 file = "https://github.com/NLnetLabs/domain/raw/refs/tags/v0.11.0/LICENSE"
